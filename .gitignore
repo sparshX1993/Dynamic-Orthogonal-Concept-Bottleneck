@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Experiment artifacts (checkpoints, logs, generated figures/tables)
+runs/
+results/
+outputs/
+snapshots/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.csv
+*.tex
+wandb/
+
+# Datasets (keep large data out of git)
+data/
+datasets/
+CLEVR_v1.0/
+CLEVR-Hans3/
+CLEVR-Hans7/
+HAM10000*/
+*.zip
+*.tar
+*.tar.gz
+
+# Generated figures
+*.png
+*.pdf
+*.jpg
+*.jpeg
+!assets/*.png          # keep any intentionally committed figures under assets/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

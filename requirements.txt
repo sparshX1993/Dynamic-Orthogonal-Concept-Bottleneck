@@ -1,0 +1,29 @@
+# Core deep-learning stack
+torch>=2.0
+torchvision>=0.15
+
+# Numerics / data
+numpy
+scipy
+pandas
+scikit-learn
+
+# Symbolic reasoning back-ends
+pgmpy            # Bayesian Network reasoner (RQ2)
+
+# Vision / IO
+pillow
+
+# Plotting
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+
+# Notes:
+#  * DINOv2 backbones are loaded via torch.hub / torchvision at runtime.
+#  * The DILP and NS-CL reasoners are implemented inline in reasoning/ and
+#    experiments/ (no external ILP package required).
+#  * Pin exact versions in your environment for full reproducibility; the paper
+#    experiments were run on Python >= 3.9 with CUDA-enabled PyTorch.

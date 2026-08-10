@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "D-OCB: Dynamic Orthogonal Concept Bottleneck"
+authors:
+  - family-names: Tiwari
+    given-names: Sparsh
+    affiliation: "University of Lübeck, Germany"
+  - family-names: Schwalbe
+    given-names: Gesina
+    affiliation: "University of Ulm, Germany"
+  - family-names: Finzel
+    given-names: Bettina
+    affiliation: "University of Bamberg, Germany"
+preferred-citation:
+  type: conference-paper
+  title: "Weakly Supervised Concept Bottleneck Learning for Robust Two-Stage Object-Centric Visual Reasoning"
+  authors:
+    - family-names: Tiwari
+      given-names: Sparsh
+    - family-names: Schwalbe
+      given-names: Gesina
+    - family-names: Finzel
+      given-names: Bettina
+  collection-title: "Conference on Neurosymbolic Learning and Reasoning (NeSy)"
+  year: 2026
