@@ -30,11 +30,11 @@ out-of-distribution generalization?*
 
 - **`Rq3_eval.py`** — the core confounder experiment on CLEVR-Hans3 (train vs OOD test
   accuracy, OOD gap, concept-entanglement heatmaps; Table 6).
-- **`Rq3_Ext.py`** — extended version covering CLEVR-Hans7 and Kandinsky patterns, plus
+- **`Rq3_Ext.py`** — extended version covering CLEVR-Hans7, plus
   the reasoning-framework ablation and a lightweight DeepProbLog baseline.
 - **`rq3_dim_sweep_hans7.py`** — the DDA latent-dimension sweep (DDA on vs off across
   a grid of initial dimensions and supervision ratios) that produces the correlation-
-  matrix visualisations (Figure 2).
+  matrix visualisations .
 - **`CLEVR_HANS7_EVAL.py`** — standalone evaluator for the sweep checkpoints; restores
   DDA-adjusted dimensions and reports train/test concept accuracy.
 
