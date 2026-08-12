@@ -8,8 +8,6 @@ Extends the CLEVR-Hans3 confounder experiment to:
 
   1. CLEVR-Hans7   — 7-class version with harder relational rules
                      (same confounded layout as Hans3 but 7 classes)
-  2. Kandinsky Patterns — 5 abstract 2D scene patterns used in αILP/NEUMANN
-                          (twopairs, closeby, red-triangle, online-pair, longline)
 
 Experimental conditions (identical to Rq3_eval.py):
   Baseline 1 — E2E CNN  (0% concept sup.)    — shortcut learner
@@ -48,11 +46,6 @@ CLEVR-Hans7:
     <hans7_root>/train/  val/  test/
     Each split: images/ + CLEVR_HANS_scenes_<split>.json  (class_id 0..6)
 
-Kandinsky Patterns:
-    <kp_root>/twopairs/    closeby/    red_triangle/
-              online_pair/ long_line/
-    Each pattern dir: train/ val/ test/
-    Each split: images/ + scenes.json  (label 0=positive,1=negative)
 
 Usage
 -----
@@ -65,13 +58,7 @@ python rq3_extended_eval.py --dataset hans7 \\
     --ocb_checkpoint_15pct /path/to/ckpt_15pct.pth \\
     --output_dir ./rq3_hans7_results
 
-# Kandinsky (auto-downloads if --kp_root not given)
-python rq3_extended_eval.py --dataset kandinsky \\
-    --kp_patterns twopairs closeby red_triangle online_pair \\
-    --data_root   /path/to/KandinskyPatterns \\
-    --src_dir     /path/to/scripts \\
-    --ocb_checkpoint_1pct  /path/to/ckpt_1pct.pth \\
-    --output_dir  ./rq3_kp_results
+
 
 # Both datasets in one run
 python rq3_extended_eval.py --dataset both \\
@@ -80,17 +67,7 @@ python rq3_extended_eval.py --dataset both \\
     --src_dir    /path/to/scripts \\
     --output_dir ./rq3_all
 
-Notes
------
-* The DILP rule tables for Hans7 and Kandinsky are defined in this file
-  (_HANS7_RULES and _KP_RULES).  They exactly mirror the rules used in
-  αILP (Fig.7, Table C.2) and NEUMANN (Appendix C).
-* Kandinsky concept vocabulary uses SHAPE (square/circle/triangle) and
-  COLOR (red/blue/yellow) — a 5-dim subset of the CLEVR 15-dim vector.
-  The model's concept heads for unused CLEVR concepts are masked out.
-* For Kandinsky, the D-OCB model is evaluated zero-shot on the 2D
-  patterns: we extract shape/color/position predicates from the same
-  concept heads trained on CLEVR/Hans3 and apply the KP rules.
+
 ==============================================================================
 """
 from __future__ import annotations
