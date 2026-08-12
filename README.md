@@ -52,7 +52,7 @@ D-OCB/
 │   │   └── HAM_EVAL.py
 │   └── rq3_confounder_resistance/    RQ3 — confounder resistance / OOD generalization
 │       ├── Rq3_eval.py                   CLEVR-Hans3 confounder experiment
-│       ├── Rq3_Ext.py                    Extended: CLEVR-Hans7 + Kandinsky
+│       ├── Rq3_Ext.py                    Extended: CLEVR-Hans7
 │       ├── rq3_dim_sweep_hans7.py        DDA latent-dimension sweep
 │       └── CLEVR_HANS7_EVAL.py           Checkpoint evaluation for the sweep
 │
