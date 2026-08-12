@@ -1,8 +1,7 @@
 # D-OCB: Dynamic Orthogonal Concept Bottleneck
 
 Reference implementation for the paper **"Weakly Supervised Concept Bottleneck
-Learning for Robust Two-Stage Object-Centric Visual Reasoning"**
-(Tiwari, Schwalbe & Finzel — Conference on Neurosymbolic Learning and Reasoning, 2026).
+Learning for Robust Two-Stage Object-Centric Visual Reasoning"**.
 
 D-OCB is an object-centric slot-VAE framework that grounds human-aligned symbolic
 predicates under extremely weak supervision (1%–15% concept labels). It is designed
